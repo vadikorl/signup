@@ -7,10 +7,10 @@
         <VerticalStackLayout Spacing="15">
             <Label Text="Create an Account" FontSize="24" HorizontalOptions="Center" />
 
-            <Entry x:Name="usernameEntry" Placeholder="Username" />
-            <Entry x:Name="emailEntry" Placeholder="Email" Keyboard="Email" />
-            <Entry x:Name="passwordEntry" Placeholder="Password" IsPassword="True" />
-            <Entry x:Name="confirmPasswordEntry" Placeholder="Confirm Password" IsPassword="True" />
+            <Entry x:Name="usernameEntry" Placeholder="Enter Username" />
+            <Entry x:Name="emailEntry" Placeholder="Enter Email" Keyboard="Email" />
+            <Entry x:Name="passwordEntry" Placeholder="Enter Password" IsPassword="True" />
+            <Entry x:Name="confirmPasswordEntry" Placeholder="Please Confirm Password" IsPassword="True" />
 
             <Label x:Name="errorLabel" TextColor="Red" IsVisible="False" />
 

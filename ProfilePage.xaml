@@ -4,7 +4,7 @@
              Title="Profile">
 
     <VerticalStackLayout Padding="20" Spacing="15">
-        <Label Text="Signup Successful!" FontSize="22" HorizontalOptions="Center" />
+        <Label Text="Successfully SignedUp!" FontSize="28" HorizontalOptions="Center" />
         <Label x:Name="usernameLabel" FontSize="18" />
         <Label x:Name="emailLabel" FontSize="18" />
 
